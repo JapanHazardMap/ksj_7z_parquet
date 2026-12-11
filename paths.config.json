@@ -35,6 +35,14 @@
     {
       "timestamp": "2026-12-11T08:10:29.815+09:00",
       "bytes": 340465267
+    },
+    {
+      "timestamp": "2026-12-11T10:49:29.552+09:00",
+      "bytes": 340465267
+    },
+    {
+      "timestamp": "2026-12-11T22:23:21.808+09:00",
+      "bytes": 394251518
     }
   ],
   "history_limit": 10,
@@ -46,5 +54,8 @@
     "fileName": "paths.config.json",
     "FullPath": "E:\\MyWorkspaces\\pnpmManagedWS\\TopoProject\\Workspace\\publicRepos\\JapanHazardMap\\ksj_7z_parquet\\paths.config.json"
   },
-  "pagedDatasets": {}
+  "pagedDatasets": {
+    "A33": "ksj_7z_parquet_p1",
+    "A53": "ksj_7z_parquet_p2"
+  }
 }
